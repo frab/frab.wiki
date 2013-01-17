@@ -9,6 +9,9 @@ Welcome to the frab wiki!
 * froscon
 * sigint
 * mrmcd
+## Screenshots
+
+Take a peek at the [[Screenshots]] page.
 
 ## First frab developers meeting
 
