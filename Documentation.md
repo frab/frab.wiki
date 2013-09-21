@@ -1,3 +1,3 @@
 # ERD
-[[images/erd.svg]]
-[images/erd.pdf](pdf)
+[svg](images/erd.svg)
+[pdf](images/erd.pdf)
