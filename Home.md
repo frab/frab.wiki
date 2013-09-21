@@ -6,13 +6,23 @@ Welcome to the frab wiki!
 
 ## Known users
 
-* froscon
-* sigint
-* mrmcd
+* FrOSCon (~ 120 talks)
+* SIGINT (~ 80 talks)
+* mrmcd 2012+2013
+* trollcon 2012
+* MetaNook 2012
+* datenspuren 2013
+* HackOver 2013
+* cosin
+* 30c3
 
 ## Screenshots
 
 Take a peek at the [[Screenshots]] page.
+
+## Documentation
+
+There is an ERD on the [[Documentation]] page.
 
 ## First frab developers meeting
 
