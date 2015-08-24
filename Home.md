@@ -15,6 +15,7 @@ Welcome to the frab wiki!
 * HackOver 2013
 * cosin
 * 30c3
+* Linuxwochen Wien
 
 ## Screenshots
 
