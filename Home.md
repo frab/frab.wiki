@@ -16,6 +16,7 @@ Welcome to the frab wiki!
 * cosin
 * 30c3
 * Linuxwochen Wien
+* Worldcongress of the Hedonist International 2015 (120 events)
 
 ## Screenshots
 
