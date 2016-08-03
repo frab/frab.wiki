@@ -18,6 +18,7 @@ Welcome to the frab wiki!
 * Grazer Linuxtage 2015, 2016
 * Linuxwochen Wien
 * Worldcongress of the Hedonist International 2015 (~120 events)
+* Camp++ 0x7df, 0x7e0
 
 ## Screenshots
 
