@@ -14,7 +14,7 @@ Welcome to the frab wiki!
 * datenspuren 2013
 * HackOver 2013
 * cosin
-* Chaos Communication Congress 30c3, 31c3, 32c3
+* Chaos Communication Congress 30c3, 31c3, 32c3, 33c3
 * Grazer Linuxtage 2015, 2016
 * Linuxwochen Wien
 * Worldcongress of the Hedonist International 2015 (~120 events)
