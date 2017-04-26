@@ -19,6 +19,7 @@ Welcome to the frab wiki!
 * Linuxwochen Wien
 * Worldcongress of the Hedonist International 2015 (~120 events)
 * Camp++ 0x7df, 0x7e0
+* [5th International Conference on Degrowth for Ecological Sustainability and Social Equity](https://budapest.degrowth.org)
 
 ## Screenshots
 
