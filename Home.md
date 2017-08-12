@@ -4,6 +4,8 @@ Welcome to the frab wiki!
 * mailinglist: frab (at) librelist.com - to subscribe just send a mail to it
 * irc: [#frab on irc.oftc.net](irc://irc.oftc.net:6667/#frab)
 
+If your conference uses frab, or you maintain a related application, please feel free to add to this page.
+
 ## Known users
 
 * FrOSCon (~ 120 talks)
@@ -28,6 +30,17 @@ Take a peek at the [[Screenshots]] page.
 ## Documentation
 
 There is an ERD on the [[Documentation]] page.
+
+## Related applications
+
+* Mobile fahrplan apps, display the program schedule in an app, some support personalized schedules
+* [Typo3 public schedule](https://github.com/Starkmann/frab_integration) replacement
+* halfnarp, public survey tool to help with assigning time slots and rooms to events
+* c4sh, a conference ticket and tshirt sale software ???
+* engelsystem, used to manage helpers and assign shifts
+* VOC tracker, manage the actual recording, cut, encode and publishing of videos for the talk
+* media.ccc.de, website for presentation videos
+
 
 ## First frab developers meeting
 
