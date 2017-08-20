@@ -29,6 +29,7 @@ Take a peek at the [[Screenshots]] page.
 
 ## Documentation
 
+The [[Manual]] page describes how to organize conferences with frab.
 There is an ERD on the [[Documentation]] page.
 
 ## Related applications
