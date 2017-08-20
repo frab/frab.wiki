@@ -48,7 +48,7 @@ _frab_ was built with community conferences in mind. FrOSCon, as well as the CCC
 
 While _frab_ supports these tasks, it does not fully automate a conference. A lot of conversation is still necessary. This can be done from within _frab_, some conferences, however, integrate _frab_ with a ticket system.
 
-![Conference Sequence Diagram](./docs/Conference Scheduling.png)
+![Conference Sequence Diagram](images/Conference Scheduling.png)
 
 ## Opinionated Software
 
@@ -209,7 +209,7 @@ The conference can be edited all the time, there is no locking. Eventually rooms
 
 After changing these settings, create a CfP to make the conference public and have speakers submit events.
 
-![Conference Settings](./docs/Conference Settings.png)
+![Conference Settings](images/Conference Settings.png)
 
 #### Timezone
 
@@ -256,7 +256,7 @@ If you want to send a mail to a certain group of speakers, like speakers from al
 
 ### Adding Crew Members
 
-![Edit Account](./docs/Edit Account.png)
+![Edit Account](images/Edit Account.png)
 
 To add crew members create a person with email and name, then on the person page enter a password on the "User account" tab. Set the "role" radio button to "crew". After saving you can edit the user again to change the specific role for the conference.
 
@@ -285,13 +285,13 @@ Since speakers will start to submit talks now, make sure the conference settings
 While waiting for the submissions to come in, you can watch the graphs on the CfP page. Since speakers tend to submit their talks close to the end date, the graph often increases dramatically in the last days of the CfP.
 So don't worry, if the graph looks like this:
 
-![Cumulative number of conference events](./docs/events_cum.png)
+![Cumulative number of conference events](images/events_cum.png)
 
 ### Reports
 
 There are several reports which can help with finding outstanding work.
 
-![Available Reports](./docs/Available Reports.png)
+![Available Reports](images/Available Reports.png)
 
 ### Feedback
 
@@ -343,7 +343,7 @@ In the past most talks only have one to three speakers for a thirty minute prese
 
 ### Publish Schedule
 
-![Scheduling Talks](./docs/Build Schedule.png)
+![Scheduling Talks](images/Build Schedule.png)
 
 After clicking on a time slot the list of accepted talks opens. After picking a talk it can be moved around by drag and drop.
 
