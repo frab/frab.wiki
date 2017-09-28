@@ -35,12 +35,12 @@ There is an ERD on the [[Documentation]] page.
 ## Related applications
 
 * Mobile fahrplan apps, display the program schedule in an app, some support personalized schedules
-* [Typo3 public schedule](https://github.com/Starkmann/frab_integration) replacement
-* halfnarp, public survey tool to help with assigning time slots and rooms to events
-* c4sh, a conference ticket and tshirt sale software ???
-* engelsystem, used to manage helpers and assign shifts
-* VOC tracker, manage the actual recording, cut, encode and publishing of videos for the talk
-* media.ccc.de, website for presentation videos
+* [Typo3 public schedule](https://github.com/Starkmann/_frab__integration) replacement
+* [halfnarp](https://github.com/erdgeist/halfnarp), a public survey tool to help with assigning time slots and rooms to events
+* Conference ticket and T-Shirt sales software like [pretix](https://github.com/pretix/pretix)
+* [engelsystem](https://github.com/engelsystem/engelsystem), used to manage helpers and assign shifts
+* [VOC tracker](https://c3voc.de/wiki/c3tracker), which manages the actual recording, cut, encode and publishing of videos for the talk
+* [voctoweb](https://github.com/voc/voctoweb), website for presentation of video recodings e.g. at https://media.ccc.de
 
 
 ## First frab developers meeting
