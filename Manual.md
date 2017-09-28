@@ -62,13 +62,13 @@ But, here is a list of well known projects integrating with _frab_:
 
 * Mobile fahrplan apps, display the program schedule in an app, some support personalized schedules
 * [Typo3 public schedule](https://github.com/Starkmann/_frab__integration) replacement
-* halfnarp, a public survey tool to help with assigning time slots and rooms to events
+* [halfnarp](https://github.com/erdgeist/halfnarp), a public survey tool to help with assigning time slots and rooms to events
 * Conference ticket and T-Shirt sales software like [pretix](https://github.com/pretix/pretix)
-* engelsystem, used to manage helpers and assign shifts
-* VOC tracker, which manages the actual recording, cut, encode and publishing of videos for the talk
-* media.ccc.de, website for presentation videos
+* [engelsystem](https://github.com/engelsystem/engelsystem), used to manage helpers and assign shifts
+* [VOC tracker](https://c3voc.de/wiki/c3tracker), which manages the actual recording, cut, encode and publishing of videos for the talk
+* [voctoweb](https://github.com/voc/voctoweb), website for presentation of video recodings e.g. at https://media.ccc.de
 
-Integration is mostly done via schedule exports to XML and JSON. However, some systems log into _frab_ directly and use the JSON output of the admin controllers.
+Integration is mostly done via schedule exports to XML and JSON. However, some systems use xCal (engelsystem) or log into _frab_ directly and use the JSON output of the admin controllers (e.g. halfnarp).
 
 ## Wording
 
