@@ -17,7 +17,7 @@ If your conference uses frab, or you maintain a related application, please feel
 * HackOver 2013
 * cosin
 * Chaos Communication Congress 30c3, 31c3, 32c3, 33c3
-* Grazer Linuxtage 2015, 2016
+* [Grazer Linuxtage](https://www.linuxtage.at/): 2015, 2016, 2017, 2018 (over 40 events each)
 * Linuxwochen Wien
 * Worldcongress of the Hedonist International 2015 (~120 events)
 * Camp++ 0x7df, 0x7e0
