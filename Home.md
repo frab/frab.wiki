@@ -23,6 +23,7 @@ If your conference uses frab, or you maintain a related application, please feel
 * Camp++ 0x7df, 0x7e0
 * [5th International Conference on Degrowth for Ecological Sustainability and Social Equity](https://budapest.degrowth.org)
 * [German speaking WikiCon 2017](https://de.wikipedia.org/wiki/Wikipedia:WikiCon_2017)
+* [CryptoRave 2018](https://cryptorave.org/en)
 
 ## Screenshots
 
