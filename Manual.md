@@ -105,7 +105,7 @@ _frab_ supports sqlite, MySQL and PostgreSQL databases. In production MySQL and 
 
 Linux distributions might not offer the required Ruby version, as such it might be necessary to install it manually via `rvm` or similar Ruby managers. It is sufficient to install it only for the user running _frab_.
 
-Most configuration is done via environment variables, which can be put in [env files](https://github.com/_frab_/_frab_/blob/master/.env.development).
+Most configuration is done via environment variables, which can be put in [env files](https://github.com/frab/frab/blob/master/.env.development).
 
 _frab_ needs access to a mail server to send emails.
 
@@ -116,7 +116,7 @@ Rails is normally accessed through a web server like Apache or nginx. These prov
 After you decided on a Rails stack and finished the deployment you can log in with `admin@example.org`.
 The password for that will be a random one. It will be printed to the console, when `rake db:seed` is invoked.
 
-For more specific instructions see the [installation document](https://github.com/_frab_/_frab_/blob/master/INSTALL.md) on the Github page.
+For more specific instructions see the [installation document](https://github.com/frab/frab/blob/master/INSTALL.md) on the Github page.
 
 ## Contributing
 
@@ -160,8 +160,8 @@ The public schedules contain these machine readable data files:
 * `speakers.json`: all the speakers
 * `events/*ics`: speparate ics for every event
 
-There is an [experimental XML schema definition for the `schedule.xml`](https://github.com/_frab_/_frab_/wiki/images/schedule.xsd) in the wiki.
-However, the source code might be easier [to read](https://github.com/_frab_/_frab_/blob/master/app/views/public/schedule/index.xml.haml).
+There is an [experimental XML schema definition for the `schedule.xml`](https://github.com/frab/frab/wiki/images/schedule.xsd) in the wiki.
+However, the source code might be easier [to read](https://github.com/frab/frab/blob/master/app/views/public/schedule/index.xml.haml).
 
 ### Private API
 
@@ -182,7 +182,7 @@ There are also applications like halfnarp who interface with the _frab_ endpoint
 * GET /statistics/events_by_state
 
 Most endpoints use the JSON format.
-Take a look at the [source code](https://github.com/_frab_/_frab_/tree/master/app/controllers) for more information.
+Take a look at the [source code](https://github.com/frab/frab/tree/master/app/controllers) for more information.
 
 ### Devise Authentication Extensions
 
