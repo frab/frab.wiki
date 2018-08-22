@@ -24,7 +24,7 @@ If your conference uses frab, or you maintain a related application, please feel
 * [5th International Conference on Degrowth for Ecological Sustainability and Social Equity](https://budapest.degrowth.org)
 * [German speaking WikiCon 2017](https://de.wikipedia.org/wiki/Wikipedia:WikiCon_2017)
 * [CryptoRave 2018](https://cryptorave.org/en)
-* [6th International Degrowth Conference](https://malmo.degrowth.org/), Malmö 2018
+* [6th International Degrowth Conference](https://malmo.degrowth.org/), Malmö 2018 [public schedule](https://scriptum.degrowth.net/en/malmo2018/public/schedule/)
 
 ## Screenshots
 
