@@ -1,3 +1,6 @@
+
+The manual has a chapter on [rake tasks for production](https://github.com/frab/frab/wiki/Manual#managing-frab-in-production).
+
 ### Export / Import conferences
 
 Creates a folder under tmp/frab\_export containing serialized data and
