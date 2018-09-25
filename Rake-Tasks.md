@@ -42,4 +42,4 @@ You may also call the following tasks manually.
 
     rake frab:add_fake_tracks
     rake frab:add_fake_persons
-
+    rake frab:add_fake_events
