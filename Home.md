@@ -25,6 +25,7 @@ If your conference uses frab, or you maintain a related application, please feel
 * [German speaking WikiCon 2017](https://de.wikipedia.org/wiki/Wikipedia:WikiCon_2017)
 * [CryptoRave 2018](https://cryptorave.org/en)
 * [6th International Degrowth Conference](https://malmo.degrowth.org/), Malmö 2018 [public schedule](https://scriptum.degrowth.net/en/malmo2018/public/schedule/)
+* [Bits & Bäume 2018](https://fahrplan.bits-und-baeume.org), Konferenz für Digitalisierung und Nachhaltigkeit (conference for digitalisation and sustainability)
 
 ## Screenshots
 
