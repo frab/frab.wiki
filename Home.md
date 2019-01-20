@@ -7,7 +7,7 @@ Welcome to the frab wiki!
 If your conference uses frab, or you maintain a related application, please feel free to add to this page.
 
 ## Known users
-
+* [BalCCon](https://balccon.org) (BalCCon 2k13-2k19)
 * FrOSCon (~ 120 talks)
 * SIGINT (~ 80 talks)
 * mrmcd 2012+2013
