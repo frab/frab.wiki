@@ -29,7 +29,7 @@
     + [Accepting Talks](#accepting-talks)
     + [Event Details and Speaker Requirements](#event-details-and-speaker-requirements)
     + [Events with Multiple Speakers](#events-with-multiple-speakers)
-    + [Publish Schedule](#publish-schedule)
+    + [Schedule](#schedule)
       - [Dynamic or Export](#dynamic-or-export)
     + [Track Speaker Attendance](#track-speaker-attendance)
   * [Reviewer](#reviewer)
@@ -38,7 +38,7 @@
 - [Checklists](#checklists)
   * [Conference Setup](#conference-setup)
   * [Schedule Talks](#schedule-talks)
-  * [Publish Schedule](#publish-schedule-1)
+  * [Publish Schedule](#publish-schedule)
 
 # Introduction
 
@@ -383,7 +383,7 @@ So, after coordinator and submitter have agreed on the number of speakers, the o
 
 In the past most talks only have one to three speakers for a thirty minute presentation. However, with panel discussions, the coordinator might have to coordinate more than five speakers and a moderator.
 
-### Publish Schedule
+### Schedule
 
 [[images/Build Schedule.png|alt=Scheduling Talks]]
 
@@ -392,7 +392,8 @@ After clicking on a time slot the list of accepted talks opens. After picking a 
 Talks are colored according to their state:
 
 * A green talk will be in the public schedule.
-* A yellow talk is not ready yet, maybe a speaker is not available or is already talking at the same time in another room. Yellow talks will be missing from the public schedule.
+* A yellow talk is not ready yet, maybe a speaker is not available or did not commucate her availablity or is already talking at the same time in another room. You can right click the event name and select "open in a new tab" to see details of the warning cause. Yellow talks will be missing from the public schedule.
+* A talk is indicated in red in case it conflicts with another talk in the same room
 
 Sometimes it is helpful to reload the drag'n'drop interface if it behaves out of order.
 
