@@ -370,7 +370,7 @@ Once speakers confirm that they give the talks, coordinators should start to loo
 * Agree on a duration for the talk with the speakers. How much of it is presentation, how much discussion?
 * Does the speaker need reimbursement, i.e. for travel or accommodations?
 * Does the speaker need transportation, i.e. if you have a shuttle bus to the conference?
-* Is a laptop, adapter or video camera necessary for the talk, or are extra microphones required?
+* Is a laptop, adapter or video camera necessary for the talk, or are extra microphones required? You can write related information in the `tech_rider` field in the event page.
 
 If the `event_state_private` conference setting is enabled, the speaker will not get any clue from the CfP interface about the acceptance/rejectance of the talk. Coordinators are even more important then.
 
