@@ -371,6 +371,7 @@ Once speakers confirm that they give the talks, coordinators should start to loo
 * Does the speaker need reimbursement, i.e. for travel or accommodations?
 * Does the speaker need transportation, i.e. if you have a shuttle bus to the conference?
 * Is a laptop, adapter or video camera necessary for the talk, or are extra microphones required? You can write related information in the `tech_rider` field in the event page.
+* Each event has room for `submission_notes`, which are visible to the submitter and to the organizing crew; and room for admin `notes`, which are only visible to the organizing crew. The latter can be useful to log decisions in the selection process, for example.
 
 If the `event_state_private` conference setting is enabled, the speaker will not get any clue from the CfP interface about the acceptance/rejectance of the talk. Coordinators are even more important then.
 
