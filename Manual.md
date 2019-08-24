@@ -10,7 +10,11 @@
     + [Ticket Servers](#ticket-servers)
     + [Public Schedule API](#public-schedule-api)
     + [Private API](#private-api)
-    + [Devise Authentication Extensions](#devise-authentication-extensions)
+    + [User authentication](#user_authentication)                                                        
+      - [Authenticate with Google](#authenticate_with_google)        
+      - [Authenticate with LDAP server](#authenticate_with_ldap_server)        
+      - [Granting administration rights to users from third-party services](#granting_administration_rights_to_users_from_third-party_services)        
+      - [Disabling frab's own username/password form](#disabling_frab's_own_username/password_form)        
 - [Conference Crew / Admin](#conference-crew---admin)
   * [Organizer](#organizer)
     + [Setting Up a New Conference](#setting-up-a-new-conference)
@@ -226,10 +230,53 @@ There are also applications like halfnarp who interface with the _frab_ endpoint
 Most endpoints use the JSON format.
 Take a look at the [source code](https://github.com/frab/frab/tree/master/app/controllers) for more information.
 
-### Devise Authentication Extensions
+### User authentication
 
-_frab_ uses [Devise](https://github.com/plataformatec/devise) for authentication. Devise supports several extensions, i.e. to integrate with LDAP or OAUTH2, add CAPTCHAs and the like.
-Configuring Devise is out of the scope of this document, but many good How-tos exist online. You will probably need the help of a developer to extend the existing authentication scheme.
+By default, frab lets individuals register to the frab website by providing a username and a password. Administrator can change that to support authentication via one or more third party services as well. It's important to notice that a user (identified by an e-mail address) can only be associated with one kind of a login. i.e., she can either login via frab's username/password form or via Google integration - not both. It is therefore best to select an authentication strategy before deploying to production.
+
+#### Authenticate with Google
+
+You'll need to get from Google a Client ID and a Client Secret. The process is something like this:
+
+1. Go to https://console.developers.google.com
+2. Select your project.
+3. Go to Credentials, then select the "OAuth consent screen" tab on top, and provide an 'EMAIL ADDRESS' and a 'PRODUCT NAME'
+
+Then update the environment variables  `GOOGLE_CLIENT_ID` and `GOOGLE_CLIENT_SECRET`.
+
+#### Authenticate with LDAP server
+
+LDAP integration is helpful when deploying frab in an enterprise, where you don't want new users to remember another password. To enable Sign in with an LDAP server, populate the following environment variables:
+* `NAME_FOR_LDAP=`  This name will appear in the frab login screen, following  "Sign in". This overrides the language-dependent value defined in the locale. This is usually the enterprise name or the name of the organization managing the access.
+* `LDAP_PROMPT_TITLE=` (optional) - This name will appear as the title in the LDAP credentials entry form. (i.e. `Enter your NASA username and password:`).
+* `LDAP_HOST=`
+* `LDAP_PORT=`
+* `LDAP_METHOD=` One of: `plain`, `ssl`, `tls`.
+* `LDAP_BASE_DN=`
+* `LDAP_UID=` or `LDAP_FILTER=` - `LDAP_UID` indicates which LDAP field is used to search users.
+    - Common values for enterprises are: `LDAP_UID=sAMAccountName` or `LDAP_UID=UserPrincipalName`
+    - Commonly `LDAP_UID=uid` for OpenLDAP
+    - You can also use LDAP_FILTER for more complex scenartios. Example: `LDAP_FILTER='(&(uid=%{username})(memberOf=cn=myapp-users,ou=groups,dc=example,dc=com))'`
+* `LDAP_BIND_DN=` not needed if server allows anonymous access. This is the Distinguished Name of the user which will be used for binding and user lookup
+* `LDAP_BIND_PASSWORD=` not needed if server allows anonymous access.
+
+See https://github.com/omniauth/omniauth-ldap documentation for more details.
+
+#### Granting administration rights to users from third-party services
+
+After logging on once, the user account is created in frab's database and then permissions and authorizations can be modified as usual, by an administration via the web UI. If frab's username/password form is enabled, you can login with the `admin@example.com` account to gain admin rights; but this account is not available if the form is disabled. The initial admin users in this case should be provided via an environment variable. For example
+
+`FRAB_EMAILS_OF_ADMINS=admin@mycompany.com,picard@enterprise.gov`
+
+You should keep this list to a minimum, and log in immediately after setting up the system in production so that the accounts are not misused.
+
+#### Disabling frab's own username/password form
+
+You can disable frab's own username/password form by specifying this environment variable:
+`DISABLE_FRAB_DIRECT_LOGIN=1`
+
+Note that once done, logging into frab is only possible through a third-party service, so you should have an admin user which can be authenticated via third party service
+
 
 # Conference Crew / Admin
 
