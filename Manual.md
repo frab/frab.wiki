@@ -22,6 +22,7 @@
       - [Timeslots](#timeslots)
       - [Event State Visible](#event-state-visible)
       - [Recording License](#recording-license)
+      - [File Attachments](#file-attachments)
       - [Misc. Features](#misc-features)
       - [Mails](#mails)
     + [Adding Crew Members](#adding-crew-members)
@@ -319,6 +320,10 @@ As a coordinator you may want to discuss with the speaker if the talk's duration
 Once a talk has been accepted, speakers can see it in the CfP interface and confirm that they will give the talk. However, some conferences do not want speakers to know before the initial announcement of the schedule, which makes sense when you are discussing talks for two days and need to revisit some decisions from day one. Since accepting is instant, this causes confusion amongst speakers, if they are watching.
 
 You can safely toggle this one back to 'visible', after announcing to make the confirm button re-appear in the CfP interface.
+
+#### File attachments
+
+Submitters (and crew) can attach files to their event submissions. When uploading, each attachment can be described with a "title". By default, this title can be anything. However, if you turn off "Attachment title is freeform" option, then attachment types are reduced to a drop-down list. This can be used to enforce uniformity and clear communications with event owners. Crew can also inspect attachments vertically (by selecting Events --> Attachments from the top navigational bar) to make sure all events have relevant material in a timely manner - or contact event owners if attachments are missing
 
 #### Recording License
 
