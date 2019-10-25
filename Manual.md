@@ -506,6 +506,7 @@ What is required to start receiving submissions?
 * Timezone
 * Timeslots and duration
 * Days
+* Accepted event types
 * Tracks (optionally)
 * Recording license (optionally)
 * Launch CfP and publish URL
