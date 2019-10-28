@@ -33,13 +33,13 @@
   * [Coordinator](#coordinator)
     + [Accepting Talks](#accepting-talks)
     + [Event Details and Speaker Requirements](#event-details-and-speaker-requirements)
-    + [Events with Multiple Speakers](#events-with-multiple-speakers)
     + [Schedule](#schedule)
       - [Dynamic or Export](#dynamic-or-export)
     + [Track Speaker Attendance](#track-speaker-attendance)
   * [Reviewer](#reviewer)
 - [Submitter](#submitter)
   * [Signing Up and Proposing an Event](#signing-up-and-proposing-an-event)
+  * [Multiple submitters, speakers and assistants](#multiple-submitters-speakers-and-assistants)
 - [Checklists](#checklists)
   * [Conference Setup](#conference-setup)
   * [Schedule Talks](#schedule-talks)
@@ -429,12 +429,6 @@ If the `event_state_private` conference setting is enabled, the speaker will not
 
 Basically the data on the submission should be in a state in which the schedule can be presented publicly.
 
-### Events with Multiple Speakers
-
-A common problem are events with multiple speakers. _frab_ does not allow speakers to add more people to a talk. Neither can they join an existing talk proposal.
-So, after coordinator and submitter have agreed on the number of speakers, the other speakers sign up with _frab_ and tell their mail addresses to the coordinator. The coordinator can then add them to the talk manually.
-
-In the past most talks only have one to three speakers for a thirty minute presentation. However, with panel discussions, the coordinator might have to coordinate more than five speakers and a moderator.
 
 ### Schedule
 
@@ -496,6 +490,12 @@ Once the talk is accepted, the speaker can change the availability for the confe
 If the talk has been accepted, the interface can be used to confirm that the talk will be given.
 
 Changing data in _frab_ does not alert the organizers of the conference. Speakers will still have to contact the crew, to notify them of last minute changes and the like.
+
+## Multiple submitters, speakers and assistants
+
+During the call for participation period, the event submitter can invite others to join as speakers to the event. The submitter would open the event details page, scroll to the bottom of the page and find an "invitation token" URL link, which she or he can send to prospective co-speakers. The co-speaker would open that URL link, sign-up to frab, and be added to the event. In the same way, submitters can invite others to join as "assistants". An assistant is notified by e-mail whenever the event is changed, and they have the same permissions as submitter and speaker. However, the availability of assistants is not taken into account when scheduling.
+
+Coordinators can do the same; and they can also manually add and remove speakers from the event's "Edit People" page, even after the call for participation window is over.
 
 # Checklists
 
