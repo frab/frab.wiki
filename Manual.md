@@ -180,6 +180,7 @@ There are several `rake` tasks available which can assist you managing _frab_. T
 * `frab:scrub_conference` removes personal details for selected conference. This removes reviewer data and people not involved in any conference for some time, but a full schedule export is still possible afterwards.
 frab `frab:scrub_conferences` scrubs personal details from all conferences which are older than three months.
 * `frab:static_program_export` exports files for the public schedule to tmp/ directory. This includes all HTML, XML, CSS and event attachments and logos. The exported schedule can be copied to another web server.
+* `frab:conference_export_attachments` exports all attachments from a frab conference. By default, the conference data is written to `/tmp/attachments/<conference_acronym>/` as a bunch of archive files, partitioned by track and attachment type. It can be used to carry all the files to the conference location on removable media, as backup.
 * `frab:video_import` imports video URLs for a conference from an URL. This is useful to display video players in the public schedule after a conference is over.
 * `paperclip_migration:migrate` migrates paperclip storage to 3.x layout for old _frab_ installations.
 * `rake pentabarf:import:all` imports data from existing pentabarf installations into _frab_.
