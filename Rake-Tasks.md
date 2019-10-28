@@ -12,6 +12,12 @@ Import a conference into another frab:
 
     RAILS_ENV=production rake frab:conference_import
 
+### Export attachments
+
+`frab:conference_export_attachments` exports all attachments from a frab conference. It can be used to carry all the files to the conference location on removable media, as backup. The conference data is written to `<EXPORT_ROOT>/<conference_acronym>/`, based on the environment variables `EXPORT_ROOT` (default `tmp/attachments`) and `CONFERENCE`. as a collection of archive files, partitioned by track and attachment type. Example
+
+    RAILS_ENV=production CONFERENCE=fishcon2020 EXPORT_ROOT=/mnt/media/usb1/ rake frab:conference_export_attachments
+
 ### Sending Mails
 
     RAILS_ENV=production rake frab:bulk_mailer subject="Conference Invite" from=conference@example.org emails=emails.lst body=body.txt.erb
