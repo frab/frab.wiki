@@ -23,6 +23,7 @@
       - [Event State Visible](#event-state-visible)
       - [Recording License](#recording-license)
       - [File Attachments](#file-attachments)
+      - [Reviewing](#reviewing)
       - [Misc. Features](#misc-features)
       - [Mails](#mails)
     + [Adding Crew Members](#adding-crew-members)
@@ -330,6 +331,10 @@ Submitters (and crew) can attach files to their event submissions. When uploadin
 
 This field is only important if you are recording the events. It is currently only used in the public XML/JSON exports.
 
+#### Reviewing
+
+By default, each reviewer is asked to provide a rating for each submission, ranging from 1/2 a star to 5 stars; plus a text comment. Organizer can ask reviewers to grade also specific aspects of each submission while reviewing, such as: applicability to specific audiences. Organizer do that by adding "review metrics" through the Conference Settings' Reviewing tab.
+
 #### Misc. Features
 
 * The feedback interface allows visitors to rate a talk after attending it. The rating and feedback is visible to the speaker. Enable this one once the conference has started.
@@ -473,6 +478,8 @@ By rating submissions and commenting on them, reviewers help the crew to pick th
 The review is visible to the conference crew, but not to the submitter of a talk.
 
 Reviewers don't have many privileges, but they are allowed to see person details and event submissions, so they can come up with a well-founded review.
+
+By default, the review includes a star rating and an optional text message. Optionally, the conference organizers can add specific review metrics which would be rated on a 1 to 5 scale too.
 
 # Submitter
 
