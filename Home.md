@@ -41,7 +41,7 @@ There is an ERD on the [[Documentation]] page.
 
 * Mobile fahrplan apps, display the program schedule in an app, some support personalized schedules
 * [Giggity](https://github.com/Wilm0r/giggity), Generic Android conference schedule viewer 
-* [Typo3 public schedule](https://github.com/Starkmann/_frab__integration) replacement
+* [Typo3 public schedule](https://github.com/Starkmann/frab_integration) replacement
 * [halfnarp](https://github.com/erdgeist/halfnarp), a public survey tool to help with assigning time slots and rooms to events
 * Conference ticket and T-Shirt sales software like [pretix](https://github.com/pretix/pretix)
 * [engelsystem](https://github.com/engelsystem/engelsystem), used to manage helpers and assign shifts
