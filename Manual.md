@@ -311,7 +311,7 @@ The timezone setting will be used throughout _frab_ to display times, which mean
 
 Events are scheduled at fixed times throughout the day.
 The timeslot duration defines the minimal duration for an event. In the schedule's day view, timeslots are rows.
-The default timeslots number will be used for all new events, but speakers can select a different duration, if enables (or "allowed") in the conference settings page.
+The default timeslots number will be used for all new events, but speakers can select a different duration, if enabled (or "allowed") in the conference settings page.
 
 Timeslot duration is tricky and cannot be easily changed once you scheduled accepted talks, so give this some thought. In general, larger timeslots make things a lot simpler, but smaller ones make you more flexible. For example: If all you need is to schedule 30 minute talks that perfectly align with full and half hours, choose 30 minutes as slot size. If you have talks that last for one hour and have 15 minute breaks between them, then 15 minutes is the perfect slot size. Note that you can make the slot size smaller later on, as long as the old slot size is a multiple of the new one. So going from 15 minutes down to 5 is fine, while going down to 10 minutes will not work.
 
