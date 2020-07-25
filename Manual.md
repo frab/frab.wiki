@@ -383,7 +383,7 @@ Since speakers will start to submit talks now, make sure the conference settings
 * Emails might get sent if you enabled the **bulk mailer**
 
 While waiting for the submissions to come in, you can watch the graphs on the CfP page. Since speakers tend to submit their talks close to the end date, the graph often increases dramatically in the last days of the CfP.
-So don't worry, if the graph looks like this:
+So don't worry if the graph looks like this:
 
 [[images/events_cum.png|alt=Cumulative number of conference events]]
 
