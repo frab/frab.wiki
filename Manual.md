@@ -280,6 +280,11 @@ You can disable frab's own username/password form by specifying this environment
 
 Note that once done, logging into frab is only possible through a third-party service, so you should have an admin user which can be authenticated via third party service
 
+#### Importing profile image
+
+For some third party authentication providers, frab can grab the user's profile image (avatar) too.
+
+The environment variable `OVERRIDE_PROFILE_PHOTO` is used to configure priorities. If set, then the Google (or LDAP) image overrides frab image on every login. If the environment variable is not set, then image is copied only if there's no avatar defined for the user.
 
 # Conference Crew / Admin
 
