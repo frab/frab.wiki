@@ -235,7 +235,7 @@ Take a look at the [source code](https://github.com/frab/frab/tree/master/app/co
 
 ### User authentication
 
-By default, frab lets individuals register to the frab website by providing a username and a password. Administrator can change that to support authentication via one or more third party services as well. It's important to notice that a user (identified by an e-mail address) can only be associated with one kind of a login. i.e., she can either login via frab's username/password form or via Google integration - not both. It is therefore best to select an authentication strategy before deploying to production.
+By default, frab lets individuals register to the frab website by providing a username and a password. Administrator can change that to support authentication via one or more third party services as well. It's important to note that a user (identified by an e-mail address) can only be associated with one kind of a login. i.e., she can either login via frab's username/password form or via Google integration - not both. It is therefore best to select an authentication strategy before deploying to production. (But please read https://github.com/frab/frab/pull/708 )
 
 #### Authenticate with Google
 
