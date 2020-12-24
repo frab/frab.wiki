@@ -336,7 +336,7 @@ You can safely toggle this one back to 'visible', after announcing to make the c
 
 Submitters (and crew) can attach files to their event submissions. When uploading, each attachment can be described with a "title". By default, this title can be anything. However, if you turn off "Attachment title is freeform" option, then attachment types are reduced to a drop-down list. This can be used to enforce uniformity and clear communications with event owners. Crew can also inspect attachments vertically (by selecting Events --> Attachments from the top navigational bar) to make sure all events have relevant material in a timely manner - or contact event owners if attachments are missing.
 
-If the environment variable `FRAB_PRESERVE_FILE_ATTACHMENTS` is set to 1, frab will not delete a file attachment when it is removed from an event by a submitter or crew. The former attachment will still be accessible to admins via the history views. To delete all such files from disk (to reclaim disk space and respect submitters' expectation of privacy), admin can use rake `frab:delete_removed_files` which will remove all files which were deleted more than a specified number of days ago.
+If the environment variable `FRAB_PRESERVE_FILE_ATTACHMENTS` is set to `1`, frab will not delete a file attachment when it is removed from an event by a submitter or crew. The former attachment will still be accessible to admins via the history views. To delete all such files from disk (to reclaim disk space and respect submitters' expectation of privacy), admin can use rake `frab:delete_removed_files` which will remove all files which were deleted more than a specified number of days ago.
 
 
 #### Recording License
