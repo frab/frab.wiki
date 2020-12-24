@@ -1,50 +1,51 @@
 - [Introduction](#introduction)
-  * [Background](#background)
-  * [Opinionated Software](#opinionated-software)
-  * [Wording](#wording)
+  - [Background](#background)
+  - [Opinionated Software](#opinionated-software)
+  - [Wording](#wording)
 - [Overview](#overview)
-  * [Installation](#installation)
-  * [Contributing](#contributing)
-  * [Managing frab in Production](#managing-frab-in-production)
-  * [Integration](#integration)
-    + [Ticket Servers](#ticket-servers)
-    + [Public Schedule API](#public-schedule-api)
-    + [Private API](#private-api)
-    + [User authentication](#user-authentication)                                                        
-      - [Authenticate with Google](#authenticate-with-google)        
-      - [Authenticate with LDAP server](#authenticate-with-ldap-server)        
-      - [Granting administration rights to users from third-party services](#granting-administration-rights-to-users-from-third-party-services)        
-      - [Disabling frab's own username/password form](#disabling-frab's-own-username/password-form)        
-- [Conference Crew / Admin](#conference-crew---admin)
-  * [Organizer](#organizer)
-    + [Setting Up a New Conference](#setting-up-a-new-conference)
+  - [Installation](#installation)
+  - [Contributing](#contributing)
+  - [Managing frab in Production](#managing-frab-in-production)
+  - [Integration](#integration)
+    - [Ticket Servers](#ticket-servers)
+    - [Public Schedule API](#public-schedule-api)
+    - [Private API](#private-api)
+    - [User authentication](#user-authentication)
+      - [Authenticate with Google](#authenticate-with-google)
+      - [Authenticate with LDAP server](#authenticate-with-ldap-server)
+      - [Granting administration rights to users from third-party services](#granting-administration-rights-to-users-from-third-party-services)
+      - [Disabling frab's own username/password form](#disabling-frabs-own-usernamepassword-form)
+      - [Importing profile image](#importing-profile-image)
+- [Conference Crew / Admin](#conference-crew--admin)
+  - [Organizer](#organizer)
+    - [Setting Up a New Conference](#setting-up-a-new-conference)
       - [Timezone](#timezone)
       - [Timeslots](#timeslots)
       - [Event State Visible](#event-state-visible)
+      - [File attachments](#file-attachments)
       - [Recording License](#recording-license)
-      - [File Attachments](#file-attachments)
       - [Reviewing](#reviewing)
       - [Misc. Features](#misc-features)
       - [Mails](#mails)
-    + [Adding Crew Members](#adding-crew-members)
-    + [Publishing Call for Participation](#publishing-call-for-participation)
-    + [Reports](#reports)
-    + [Feedback](#feedback)
-    + [After the Conference](#after-the-conference)
-  * [Coordinator](#coordinator)
-    + [Accepting Talks](#accepting-talks)
-    + [Event Details and Speaker Requirements](#event-details-and-speaker-requirements)
-    + [Schedule](#schedule)
+    - [Adding Crew Members](#adding-crew-members)
+    - [Publishing Call for Participation](#publishing-call-for-participation)
+    - [Reports](#reports)
+    - [Feedback](#feedback)
+    - [After the Conference](#after-the-conference)
+  - [Coordinator](#coordinator)
+    - [Accepting Talks](#accepting-talks)
+    - [Event Details and Speaker Requirements](#event-details-and-speaker-requirements)
+    - [Schedule](#schedule)
       - [Dynamic or Export](#dynamic-or-export)
-    + [Track Speaker Attendance](#track-speaker-attendance)
-  * [Reviewer](#reviewer)
+    - [Track Speaker Attendance](#track-speaker-attendance)
+  - [Reviewer](#reviewer)
 - [Submitter](#submitter)
-  * [Signing Up and Proposing an Event](#signing-up-and-proposing-an-event)
-  * [Multiple submitters, speakers and assistants](#multiple-submitters-speakers-and-assistants)
+  - [Signing Up and Proposing an Event](#signing-up-and-proposing-an-event)
+  - [Multiple submitters, speakers and assistants](#multiple-submitters-speakers-and-assistants)
 - [Checklists](#checklists)
-  * [Conference Setup](#conference-setup)
-  * [Schedule Talks](#schedule-talks)
-  * [Publish Schedule](#publish-schedule)
+  - [Conference Setup](#conference-setup)
+  - [Schedule Talks](#schedule-talks)
+  - [Publish Schedule](#publish-schedule)
 
 # Introduction
 
@@ -181,7 +182,7 @@ There are several `rake` tasks available which can assist you managing _frab_. T
 * `frab:scrub_conference` removes personal details for selected conference. This removes reviewer data and people not involved in any conference for some time, but a full schedule export is still possible afterwards.
 frab `frab:scrub_conferences` scrubs personal details from all conferences which are older than three months.
 * `frab:static_program_export` exports files for the public schedule to tmp/ directory. This includes all HTML, XML, CSS and event attachments and logos. The exported schedule can be copied to another web server.
-* `frab:conference_export_attachments` exports all attachments from a frab conference. By default, the conference data is written to `/tmp/attachments/<conference_acronym>/` as a bunch of archive files, partitioned by track and attachment type. It can be used to carry all the files to the conference location on removable media, as backup.
+* `frab:conference_export_attachments` exports all attachments from a _frab_ conference. By default, the conference data is written to `/tmp/attachments/<conference_acronym>/` as a bunch of archive files, partitioned by track and attachment type. It can be used to carry all the files to the conference location on removable media, as backup.
 * `frab:video_import` imports video URLs for a conference from an URL. This is useful to display video players in the public schedule after a conference is over.
 * `paperclip_migration:migrate` migrates paperclip storage to 3.x layout for old _frab_ installations.
 * `rake pentabarf:import:all` imports data from existing pentabarf installations into _frab_.
@@ -237,9 +238,9 @@ Take a look at the [source code](https://github.com/frab/frab/tree/master/app/co
 
 ### User authentication
 
-By default, frab lets individuals register to the frab website by providing a username and a password. Administrator can change that to support authentication via one or more third party services as well. A user which signed-up/logged in with any of the options enabled, can log in with any other authentication providers, providing the e-mail address used for log-in is the same. It is therefore the administrator's repsonsibility to only link to trustworthy providers.
+By default, _frab_ lets individuals register to the _frab_ website by providing a username and a password. Administrator can change that to support authentication via one or more third party services as well. A user which signed-up/logged in with any of the options enabled, can log in with any other authentication providers, providing the e-mail address used for log-in is the same. It is therefore the administrator's repsonsibility to only link to trustworthy providers.
 
-If a user initially signed-up directly in with frab, then the same password will be available after logging in with other authatcation service. If she first logs in with a third-party service, then a new password is assigned (for log-in via the frab form) but this password is never communicated to the user so it's effectively blocked. 
+If a user initially signed-up directly in with frab, then the same password will be available after logging in with other authatcation service. If she first logs in with a third-party service, then a new password is assigned (for log-in via the _frab_ form) but this password is never communicated to the user so it's effectively blocked. 
 
 #### Authenticate with Google
 
@@ -253,8 +254,8 @@ Then update the environment variables  `GOOGLE_CLIENT_ID` and `GOOGLE_CLIENT_SEC
 
 #### Authenticate with LDAP server
 
-LDAP integration is helpful when deploying frab in an enterprise, where you don't want new users to remember another password. To enable Sign in with an LDAP server, populate the following environment variables:
-* `NAME_FOR_LDAP=`  This name will appear in the frab login screen, following  "Sign in". This overrides the language-dependent value defined in the locale. This is usually the enterprise name or the name of the organization managing the access.
+LDAP integration is helpful when deploying _frab_ in an enterprise, where you don't want new users to remember another password. To enable Sign in with an LDAP server, populate the following environment variables:
+* `NAME_FOR_LDAP=`  This name will appear in the _frab_ login screen, following  "Sign in". This overrides the language-dependent value defined in the locale. This is usually the enterprise name or the name of the organization managing the access.
 * `LDAP_PROMPT_TITLE=` (optional) - This name will appear as the title in the LDAP credentials entry form. (i.e. `Enter your NASA username and password:`).
 * `LDAP_HOST=`
 * `LDAP_PORT=`
@@ -271,7 +272,7 @@ See https://github.com/omniauth/omniauth-ldap documentation for more details.
 
 #### Granting administration rights to users from third-party services
 
-After logging on once, the user account is created in frab's database and then permissions and authorizations can be modified as usual, by an administration via the web UI. If frab's username/password form is enabled, you can login with the `admin@example.com` account to gain admin rights; but this account is not available if the form is disabled. The initial admin users in this case should be provided via an environment variable. For example
+After logging on once, the user account is created in _frab's_ database and then permissions and authorizations can be modified as usual, by an administration via the web UI. If _frab's_ username/password form is enabled, you can login with the `admin@example.com` account to gain admin rights; but this account is not available if the form is disabled. The initial admin users in this case should be provided via an environment variable. For example
 
 `FRAB_EMAILS_OF_ADMINS=admin@mycompany.com,picard@enterprise.gov`
 
@@ -279,16 +280,16 @@ You should keep this list to a minimum, and log in immediately after setting up 
 
 #### Disabling frab's own username/password form
 
-You can disable frab's own username/password form by specifying this environment variable:
+You can disable _frab's_ own username/password form by specifying this environment variable:
 `DISABLE_FRAB_DIRECT_LOGIN=1`
 
-Note that once done, logging into frab is only possible through a third-party service, so you should have an admin user which can be authenticated via third party service
+Note that once done, logging into _frab_ is only possible through a third-party service, so you should have an admin user which can be authenticated via third party service
 
 #### Importing profile image
 
-For some third party authentication providers, frab can grab the user's profile image (avatar) too.
+For some third party authentication providers, _frab_ can grab the user's profile image (avatar) too.
 
-The environment variable `OVERRIDE_PROFILE_PHOTO` is used to configure priorities. If set, then the Google (or LDAP) image overrides frab image on every login. If the environment variable is not set, then image is copied only if there's no avatar defined for the user.
+The environment variable `OVERRIDE_PROFILE_PHOTO` is used to configure priorities. If set, then the Google (or LDAP) image overrides _frab_ image on every login. If the environment variable is not set, then image is copied only if there's no avatar defined for the user.
 
 # Conference Crew / Admin
 
@@ -336,7 +337,7 @@ You can safely toggle this one back to 'visible', after announcing to make the c
 
 Submitters (and crew) can attach files to their event submissions. When uploading, each attachment can be described with a "title". By default, this title can be anything. However, if you turn off "Attachment title is freeform" option, then attachment types are reduced to a drop-down list. This can be used to enforce uniformity and clear communications with event owners. Crew can also inspect attachments vertically (by selecting Events --> Attachments from the top navigational bar) to make sure all events have relevant material in a timely manner - or contact event owners if attachments are missing.
 
-If the environment variable `FRAB_PRESERVE_FILE_ATTACHMENTS` is set to `1`, frab will not delete a file attachment when it is removed from an event by a submitter or crew. The former attachment will still be accessible to admins via the history views. To delete all such files from disk (to reclaim disk space and respect submitters' expectation of privacy), admin can use rake `frab:delete_removed_files` which will remove all files which were deleted more than a specified number of days ago.
+If the environment variable `FRAB_PRESERVE_FILE_ATTACHMENTS` is set to `1`, _frab_ will not delete a file attachment when it is removed from an event by a submitter or crew. The former attachment will still be accessible to admins via the history views. To delete all such files from disk (to reclaim disk space and respect submitters' expectation of privacy), admin can use rake `frab:delete_removed_files` which will remove all files which were deleted more than a specified number of days ago.
 
 
 #### Recording License
