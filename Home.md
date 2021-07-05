@@ -9,6 +9,7 @@ If your conference uses frab, or you maintain a related application, please feel
 ## Known users
 * [BalCCon](https://balccon.org) (BalCCon 2k13-2k19)
 * FrOSCon (~ 120 talks)
+* FSCons (https://fscons.org)
 * SIGINT (~ 80 talks)
 * mrmcd 2012+2013
 * trollcon 2012
