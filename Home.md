@@ -28,7 +28,7 @@ If your conference uses frab, or you maintain a related application, please feel
 * [6th International Degrowth Conference](https://malmo.degrowth.org/), Malmö 2018 [public schedule](https://scriptum.degrowth.net/en/malmo2018/public/schedule/)
 * [Bits & Bäume 2018](https://fahrplan.bits-und-baeume.org), Konferenz für Digitalisierung und Nachhaltigkeit (conference for digitalisation and sustainability)
 * [AgiLeMans](https://evenements.agilemans.org) Agile Day at Le Mans France in January each year
-* [Studentische Tagung Sprachwissenschaft](https://www.stuts.de/): 65.–69. StuTS (2019–2021)
+* [Studentische Tagung Sprachwissenschaft](https://www.stuts.de/): 65.–73. StuTS (2019–2023)
 * [TaCoS/Tagung der Computerlinguistik-Studierenden](https://linguistik.computer/): 2021
 
 ## Screenshots
